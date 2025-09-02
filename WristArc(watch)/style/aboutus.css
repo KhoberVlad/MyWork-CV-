@@ -1,0 +1,244 @@
+.experience {
+    position: absolute;
+    content: '';
+    right: 90px;
+    top: 0%;
+    width: 150px;
+    height: 150px;
+    transform: translateY(-50%);
+    border: 5px solid #000;
+    font-size: 16px;
+    padding: 30px 10px;
+    line-height: 24px;
+    text-align: center;
+    background: #A67314;
+    color: #ffffff;
+    font-weight: 600;
+}
+.experience p{
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+.mark-text{
+    color: #A67314;
+}
+.secondsection{
+    margin-top: 100px;
+    margin-bottom: 100px;
+
+}
+.secondsection a {
+    background-image: linear-gradient(to top, #A67314 50%, black 50%);
+    background-size: 100% 200%;
+    background-position: 0% 0%; 
+    transition: background-position 0.5s ease;
+    
+    color: white;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+    padding: 12px 24px;
+    position: relative;
+    overflow: hidden;
+    background-color: black;
+  }
+  .secondsection a:hover {
+    background-position: 0% 100%;
+  }
+  .fa{
+    margin-left: 2px;
+  }
+  .thirdsection {
+    background-color: #f5f5f5;
+    padding-top: 120px;
+    padding-bottom: 120px;
+  }
+  
+  .section-title h2 {
+    color: #333;
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  .sr-ft-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .sr-ft-list li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    position: relative;
+  }
+  
+  .sr-ft-list li .icon-wrapper {
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #fff;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    z-index: 2;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+  
+  .leftside .icon-wrapper {
+    left: -40px;
+  }
+  
+  .sr-ft-list.left-aligned li .icon-wrapper {
+    right: -40px;
+  }
+  
+  .sr-ft-list li .icon-wrapper img {
+    width: 60%;
+    height: auto;
+    padding: 0;
+  }
+  
+  .sr-ft-list .sr-ft-list-content {
+    background-color: #ffffff;
+    padding: 25px 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    position: relative;
+    z-index: 1;
+    flex-grow: 1;
+  }
+  
+  .sr-ft-list .sr-ft-list-content h6 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+  }
+  
+  .sr-ft-list .sr-ft-list-content p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 0;
+  }
+  
+  .sr-ft-list.left-aligned li .sr-ft-list-content {
+    text-align: right;
+    padding-right: 70px;
+  }
+  
+  .sr-ft-list.right-aligned li .sr-ft-list-content {
+    padding-left: 70px;
+    text-align: left;
+  }
+  
+  /* --- ✅ АДАПТИВНІСТЬ --- */
+  @media (max-width: 768px) {
+    .thirdsection {
+      padding: 60px 20px;
+    }
+  
+    .section-title h2 {
+      font-size: 2rem;
+    }
+  
+    .rightside,
+    .leftside {
+      margin-top: 2rem;
+    }
+  
+    .sr-ft-list li {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .sr-ft-list li .icon-wrapper {
+      position: relative;
+      top: 0;
+      left: 0;
+      right: 0;
+      transform: none;
+      margin-bottom: 1rem;
+    }
+  
+    .sr-ft-list .sr-ft-list-content {
+      padding: 20px;
+      text-align: center !important;
+    }
+  
+    .sr-ft-list.left-aligned li .sr-ft-list-content,
+    .sr-ft-list.right-aligned li .sr-ft-list-content {
+      padding: 20px !important;
+    }
+  
+    .car-wrapper {
+      margin-top: 2rem;
+    }
+  
+    .car-wrapper img {
+      max-width: 100%;
+      height: auto;
+    }
+  }
+  
+.card{
+    margin-right: 30px;
+    margin-left: 30px;
+}
+.card-body a{
+    text-decoration: none;
+  }
+  .btn-shopnow {
+    background-image: linear-gradient(to top,    #A67314 50%, black 50%);
+    background-size: 100% 200%;
+    background-position: 0% 0%; 
+    transition: background-position 0.5s ease;
+    border-radius:5px !important;
+    
+    color: white;
+    border: none;
+    font-weight: bold;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+    padding: 12px 24px;
+    position: relative;
+    overflow: hidden;
+    background-color: black;
+  }
+  .btn-shopnow i{
+    margin-left: 5px;
+  }
+  .btn-shopnow:hover {
+    background-position: 0% 100%; /* градієнт "виїжджає" знизу */
+  }
+  @media (max-width: 768px) {
+    .experience{
+        right: -10px
+    }
+    .aboutus{
+        margin-top: 90px;
+    }
+    .card-body a{
+        width: 170px;
+        padding-left: 25px;
+        padding-right: 25px;
+    }
+    .card-body a:last-child{
+        margin-left: 2px;
+    }
+  }

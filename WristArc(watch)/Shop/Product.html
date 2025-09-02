@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WristArc</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="shortcut icon" href="../media/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="../style/mainstyle.css">
+        <link rel="stylesheet" href="../style/Product.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg text-white">
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+          <!-- Logo + toggler -->
+          <div class="d-flex align-items-center">
+            <a class="navbar-brand text-white" href="#">
+              <img src="../media/logo.png" alt="Logo" height="40">
+            </a>
+            <button class="navbar-toggler border-0 white-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+              aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon white-toggler"></span>
+            </button>
+          </div>
+          <!-- Main nav and icons -->
+          <div class="collapse navbar-collapse justify-content-between" id="navbarNavDropdown">
+            <!-- Navigation menu -->
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item">
+                <a class="nav-link text-white ms-3" href="../index.html">HOME</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                  SHOP
+                </a>
+                <ul class="dropdown-menu bg-black">
+                  <li><a class="dropdown-item text-white" href="./shop.html">Shop</a></li>
+                  <li><a class="dropdown-item text-white" href="./Product.html">Product</a></li>
+                </ul>
+              </li>
+               <li class="nav-item dropdown position-static">
+                <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+                  PAGES
+                </a>
+                <div class="dropdown-menu w-100 mt-0 border-0 shadow-lg ">
+                  <div class="container py-4">
+                    <div class="row">
+                      <div class="col-md-3">
+                        <h6 class="text-uppercase fw-bold">Shop Layout</h6>
+                        <ul class="list-unstyled">
+                          <li><a class="dropdown-item" href="./shop.html">Shop</a></li>
+                        </ul>
+                      </div>
+                      <div class="col-md-3">
+                        <h6 class="text-uppercase fw-bold">Product Details</h6>
+                        <ul class="list-unstyled">
+                          <li><a class="dropdown-item" href="./Product.html">Product</a></li>
+                        </ul>
+                      </div>
+                      <div class="col-md-3">
+                        <h6 class="text-uppercase fw-bold">Shop Pages</h6>
+                        <ul class="list-unstyled">
+                          <li><a class="dropdown-item" href="../Profile/Login.html">Login</a></li>
+                          <li><a class="dropdown-item" href="../Profile/Sign up.html">Register</a></li>
+                          <li><a class="dropdown-item" href="../Profile/Login.html">My Account</a></li>
+                          <li><a class="dropdown-item" href="../Profile/wishlist.html">Wishlist</a></li>
+                        </ul>
+                      </div>
+                      <div class="col-md-3 pages-img">
+                        <img src="../media/banner-12.jpg" class="" alt="BlackFriday">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white ms-3" href="../aboutus/Aboutus.html">ABOUT US</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white ms-3" href="../Blog/Blog.html">BLOG</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link text-white ms-3" href="../Contact us/Contactus.html">CONTACT US</a>
+              </li>
+            </ul>
+      
+            <!-- Right-side icons -->
+            <div class="d-flex align-items-center" id="icons">
+    
+              <!-- Dropdown: Person icon -->
+              <div class="dropdown">
+                <a href="#" class="text-white px-2" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                  <i class="bi bi-person"></i>
+                </a>
+                <ul class="dropdown-menu dropdown-menu-end " aria-labelledby="userDropdown">
+                  <li><a class="dropdown-item text-black" href="../Profile/Login.html">Login</a></li>
+                  <li><a class="dropdown-item text-black" href="../Profile/My Profile.html">My Profile</a></li>
+                  <li><a class="dropdown-item text-black" href="../Profile/">Orders</a></li>
+                  <li><hr class="dropdown-divider"></li>
+                  <li><a class="dropdown-item text-black" href="../Profile/Sign up.html">Sign up</a></li>
+                </ul>
+              </div>
+              <!-- Separator -->
+              <div class="border-start mx-2" style="height: 20px;"></div>
+              <!-- Search icon -->
+              <a href="#" class="text-white px-2"><i class="bi bi-search"></i></a>
+              <div class="border-start mx-2" style="height: 20px;"></div>
+              <!-- Bag icon -->
+              <a href="#" class="text-white px-2"><i class="bi bi-bag"></i></a>
+            
+            </div>
+          </div>
+        </div>
+      </nav>
+    <section class="breadcrumb-style-2">
+        <div class="container">
+              <div class="row">
+                  <div class="col-12">
+                      <div class="breadcrumb-content-wrapper position-relative z-3">
+                          <h2 class="">Product</h2>
+                          <ol class="breadcrumb">
+                              <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                              <li class="breadcrumb-item"><a href="../Profile/My Profile.html">Page</a></li>
+                              <li class="breadcrumb-item">Product</li>
+                          </ol>
+                      </div>
+                  </div>
+              </div>
+          </div>
+      </section>
+<section>
+    <div class="product-page mt-4 mb-5">
+        <!-- Ліва частина -->
+        <div class="product-image">
+          <img src="../media/1.png" alt="Titan Mechanical" class="main-watch">
+      
+          <div class="thumbnails">
+            <img src="../media/2.png" class="thumb selected">
+            <img src="../media/3.png" class="thumb">
+            <img src="../media/4.png" class="thumb">
+            <img src="../media/5.png" class="thumb">
+          </div>
+        </div>
+      
+        <!-- Права частина -->
+        <div class="product-details">
+          <p class="category">Sports</p>
+          <h1 class="title">Titan Mechanical</h1>
+          <div class="rating">
+            ⭐⭐⭐⭐☆ <span>(8 Customer Reviews)</span>
+          </div>
+      
+          <div class="price-section">
+            <span class="old-price">$100.00</span>
+            <span class="new-price">$75.00</span>
+            <span class="discount">25% OFF</span>
+          </div>
+      
+          <p class="description">
+            Our watches are made for your wrists, crafted with love & care. We strive to provide all kinds of watches, from classic to the latest designs. We sell authentic products with warranties.
+          </p>
+      
+          <div class="features">
+            <p><strong>SKU:</strong> 1998</p>
+            <p><strong>Product Id:</strong> 0707</p>
+            <p><strong>Product Category:</strong> Men's Wrist Watch</p>
+            <p><strong>Battery Capacity:</strong> 72 Hours</p>
+          </div>
+      
+          <div class="options">
+            <div class="sizes">
+              <label>Select Size:</label>
+              <button>S</button>
+              <button>M</button>
+              <button>L</button>
+            </div>
+      
+            <div class="colors">
+              <label>Colors:</label>
+              <span class="color" style="background:#0b4f4f;"></span>
+              <span class="color" style="background:#222;"></span>
+              <span class="color" style="background:#e69200;"></span>
+              <span class="color" style="background:#f2ca02;"></span>
+            </div>
+          </div>
+      
+          <div class="quantity-actions">
+            <div class="quantity">
+              <button>-</button>
+              <input type="text" value="10">
+              <button>+</button>
+            </div>
+      
+            <div class="buttons">
+              <button class="add-to-cart">🛒 Add To Cart</button>
+              <button class="buy-now">Buy Now</button>
+              <button class="wishlist">❤️</button>
+            </div>
+          </div>
+      
+          <div class="extra-links">
+            <a href="#">✔ Check Store availability</a>
+            <a href="#">🚚 Delivery and Return</a>
+          </div>
+        </div>
+      </div>      
+</section>
+<section class=" mb-5">
+    <div class="container py-5 product-description-section">
+        <h3 class="product-desc-title mb-4 pb-2">
+            Product Description
+            <span class="title-underline"></span>
+        </h3>
+    
+        <div class="tabs-navigation mb-4">
+            <button class="tab-btn active" data-tab="description">Description</button>
+            <button class="tab-btn" data-tab="specification">Specification</button>
+            <button class="tab-btn" data-tab="reviews">Reviews<span class="tab-count">[1]</span></button>
+            <button class="tab-btn" data-tab="faqs">FAQ's</button>
+            <button class="tab-btn" data-tab="size-guide">Size Guide</button>
+        </div>
+    
+        <div class="tab-content-wrapper">
+            <h4 class="tab-content-title">Description</h4>
+            <div class="tab-pane active" id="description-pane">
+                <p>The digital compass, barometer/altimeter, and thermometer Triple Sensor helps you stay on top of changes in the natural environment, while Tough Solar converts light into the energy needed to power the watch.</p>
+                <p>The raised index numbers on the dial are boldly balanced with a wide stainless steel bezel. The resin components used for the case, case back, and soft urethane band are made with bio-based resins produced using renewable organic resources such as castor oil plants and corn, helping to reduce the ecological footprint of this watch.</p>
+            </div>
+            <div class="tab-pane" id="specification-pane" style="display: none;">
+                <p><strong>Movement:</strong> Quartz</p>
+                <p><strong>Water Resistance:</strong> 200M</p>
+                <p><strong>Material:</strong> Stainless Steel, Resin</p>
+            </div>
+            <div class="tab-pane" id="reviews-pane" style="display: none;">
+                <p>Excellent product! Very durable and stylish. (1 review)</p>
+            </div>
+            <div class="tab-pane" id="faqs-pane" style="display: none;">
+                <p><strong>Q: Is this watch water-resistant?</strong> A: Yes, it is water-resistant up to 200 meters.</p>
+            </div>
+            <div class="tab-pane" id="size-guide-pane" style="display: none;">
+                <p>Refer to our detailed size guide for wrist measurements.</p>
+            </div>
+        </div>
+    </div>
+</section>
+      <footer class=" text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-3 mb-4 textcompany">
+                    <h5 class="mb-5">
+                        <img src="../media/logo.png" alt="WristArc Logo" class="footer-logo me-2"><br>
+                    </h5>
+                    <p class="description">
+                        Our watches are made for your wrists, Crafted with Love & Care. We strive to
+                        provide all kinds of watches, from
+                        classic to the latest designs. We sell
+                        authentic products with warranties.
+                    </p>
+                    <h6 class="mt-4 mb-3 d-flex Follow">Follow us on <div class="underline"></div></h6>
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a></li>
+                        <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-twitter"></i></a></li>
+                        <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-instagram"></i></a></li>
+                        <li class="list-inline-item"><a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                </div>
+    
+                <div class="col-12 col-md-2 mb-4 link" >
+                    <h6 class="mb-5">Quick links</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../aboutus/About us.html" class=" text-decoration-none">About Us</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Shop/shop.html" class=" text-decoration-none">Shop Now</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Privacy Policy</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Brands</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Contact us/Contactus.html" class=" text-decoration-none">Contact Us</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Returns</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Site Map</a></li>
+                    </ul>
+                </div>
+    
+                <div class="col-12 col-md-2 mb-4 link">
+                    <h6 class="mb-5">My Account</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Profile/Login.html" class=" text-decoration-none">Login</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Profile/Sign up.html" class=" text-decoration-none">Register</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Profile/Login.html" class=" text-decoration-none">My Account</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Cart</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Checkout</a></li>
+                        <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Profile/wishlist.html" class=" text-decoration-none">Wishlist</a></li>
+                    </ul>
+                </div>
+    
+                <div class="col-12 col-md-3 mb-4 link">
+                    <h6 class="mb-5">Contact Us</h6>
+                    <p class="small mb-2"><i class="fas fa-map-marker-alt me-2"></i>A101, Mumbai India.</p>
+                    <p class="small mb-2"><i class="fas fa-envelope me-2"></i>demo@example.com</p>
+                    <p class="small mb-2"><i class="fas fa-phone me-2"></i>+91-1234567890</p>
+                    <p class="small"><i class="fas fa-clock me-2"></i>Mon-Sat 10:00pm - 7:00pm</p>
+                </div>
+    
+                <div class="col-12 col-md-2 mb-4">
+                    <h6 class="mb-3">Quick Inquiry</h6>
+                    <form class="">
+                        <div>
+                            <input type="text" class="form-control form-control-sm" placeholder="Name">
+                        </div>
+                        <div>
+                            <input type="email" class="form-control form-control-sm" placeholder="Email">
+                        </div>
+                        <div>
+                            <input type="tel" class="form-control form-control-sm" placeholder="Phone">
+                        </div>
+                        <div>
+                            <input type="text" class="form-control form-control-sm" placeholder="Subject">
+                        </div>
+                        <button type="submit" class="btn" id="btn-sumbit">Submit</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-4 border-secondary">
+            <div class="row align-items-center small">
+                <div class="col-12 col-md-4 text-md-start text-center mb-2 mb-md-0">
+                    <p class="mb-0 ">&copy; All rights reserved.</p>
+                </div>
+                <div class="col-12 col-md-4 text-center mb-2 mb-md-0 PaymentMethods">
+                    <img src="../media/mastercard.png" alt="Payment Methods" class="img-fluid">
+                    <img src="../media/visa.png" alt="Payment Methods" class="img-fluid">
+                    <img src="../media/paypal.png" alt="Payment Methods" class="img-fluid">    
+                </div>
+                <div class="col-12 col-md-4 text-md-end text-center ">
+                    <ul class="list-inline mb-0">
+                        <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Shipping Policy</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Terms of use</a></li>
+                        <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Privacy policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+          <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</body>
+</html>

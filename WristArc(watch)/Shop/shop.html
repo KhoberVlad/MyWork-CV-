@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>WristArc</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+        <link rel="shortcut icon" href="/media/favicon.ico" type="image/x-icon">
+        <link rel="stylesheet" href="../style/mainstyle.css">
+        <link rel="stylesheet" href="../style/shopfullwigth.css">
+</head>
+<body> <nav class="navbar navbar-expand-lg text-white">
+  <div class="container-fluid d-flex justify-content-between align-items-center">
+    <!-- Logo + toggler -->
+    <div class="d-flex align-items-center">
+      <a class="navbar-brand text-white" href="#">
+        <img src="../media/logo.png" alt="Logo" height="40">
+      </a>
+      <button class="navbar-toggler border-0 white-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon white-toggler"></span>
+      </button>
+    </div>
+    <!-- Main nav and icons -->
+    <div class="collapse navbar-collapse justify-content-between" id="navbarNavDropdown">
+      <!-- Navigation menu -->
+      <ul class="navbar-nav mx-auto">
+        <li class="nav-item">
+          <a class="nav-link text-white ms-3" href="../index.html">HOME</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            SHOP
+          </a>
+          <ul class="dropdown-menu bg-black">
+            <li><a class="dropdown-item text-white" href="#">Shop</a></li>
+            <li><a class="dropdown-item text-white" href="#">Product</a></li>
+          </ul>
+        </li>
+         <li class="nav-item dropdown position-static">
+          <a class="nav-link dropdown-toggle text-white" href="#" data-bs-toggle="dropdown">
+            PAGES
+          </a>
+          <div class="dropdown-menu w-100 mt-0 border-0 shadow-lg ">
+            <div class="container py-4">
+              <div class="row">
+                <div class="col-md-3">
+                  <h6 class="text-uppercase fw-bold">Shop Layout</h6>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" href="./shop.html">Shop</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-3">
+                  <h6 class="text-uppercase fw-bold">Product Details</h6>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" href="./Product.html">Product</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-3">
+                  <h6 class="text-uppercase fw-bold">Shop Pages</h6>
+                  <ul class="list-unstyled">
+                    <li><a class="dropdown-item" href="../Profile/Login.html">Login</a></li>
+                    <li><a class="dropdown-item" href="../Profile/Sign up.html">Register</a></li>
+                    <li><a class="dropdown-item" href="../Profile/Login.html">My Account</a></li>
+                    <li><a class="dropdown-item" href="#">Cart</a></li>
+                    <li><a class="dropdown-item" href="#">Checkout</a></li>
+                    <li><a class="dropdown-item" href="../Profile/wishlist.html">Wishlist</a></li>
+                  </ul>
+                </div>
+                <div class="col-md-3 pages-img">
+                  <img src="../media/banner-12.jpg" class="" alt="BlackFriday">
+                </div>
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white ms-3" href="../aboutus/Aboutus.html">ABOUT US</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white ms-3" href="../Blog/Blog.html">BLOG</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white ms-3" href="../Contact us/Contactus.html">CONTACT US</a>
+        </li>
+      </ul>
+
+      <!-- Right-side icons -->
+      <div class="d-flex align-items-center" id="icons">
+
+        <!-- Dropdown: Person icon -->
+        <div class="dropdown">
+          <a href="#" class="text-white px-2" id="userDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="bi bi-person"></i>
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end " aria-labelledby="userDropdown">
+            <li><a class="dropdown-item text-black" href="../Profile/Login.html">Login</a></li>
+            <li><a class="dropdown-item text-black" href="../Profile/My Profile.html">My Profile</a></li>
+            <li><a class="dropdown-item text-black" href="../Profile/">Orders</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item text-black" href="../Profile/Sign up.html">Sign up</a></li>
+          </ul>
+        </div>
+        <!-- Separator -->
+        <div class="border-start mx-2" style="height: 20px;"></div>
+        <!-- Search icon -->
+        <a href="#" class="text-white px-2"><i class="bi bi-search"></i></a>
+        <div class="border-start mx-2" style="height: 20px;"></div>
+        <!-- Bag icon -->
+        <a href="#" class="text-white px-2"><i class="bi bi-bag"></i></a>
+      
+      </div>
+    </div>
+  </div>
+</nav>
+<section class="breadcrumb-style-2">
+  <div class="container">
+        <div class="row">
+            <div class="col-12">
+                <div class="breadcrumb-content-wrapper position-relative z-3">
+                    <h2 class="">Shop</h2>
+                    <ol class="breadcrumb">
+                        <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                        <li class="breadcrumb-item"><a href="../Profile/My Profile.html">Page</a></li>
+                        <li class="breadcrumb-item">Shop</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<div class="container py-5">
+  <div class="d-flex justify-content-between align-items-center mb-4">
+      <p class="text-muted mb-0">Showing 1-4 of 12 Results</p>
+      <div class="d-flex align-items-center">
+          <div class="btn-group me-3" role="group" aria-label="Layout toggle">
+              <button type="button" class="btn btn-outline-dark active layout-btn"><i class="fas fa-th"></i></button>
+              <button type="button" class="btn btn-outline-dark layout-btn"><i class="fas fa-list"></i></button>
+          </div>
+          <div class="d-flex align-items-center">
+              <span class="me-2 text-muted">Sort by:</span>
+              <select class="form-select form-select-sm">
+                  <option selected>Default Sorting</option>
+                  <option value="1">Price: Low to High</option>
+                  <option value="2">Price: High to Low</option>
+                  <option value="3">Newest Arrivals</option>
+              </select>
+          </div>
+      </div>
+  </div>
+
+  <div class="card search-option-card shadow-sm mb-4">
+      <div class="card-body">
+          <h5 class="card-title fw-bold text-white mb-0 p-4" style="background-color: #212121;">Search Option</h5>
+          <div class="p-3"> <div class="row g-3">
+                  <div class="col-md-4">
+                      <label for="selectCategory" class="form-label text-muted">Select Category</label>
+                      <select class="form-select" id="selectCategory">
+                          <option selected>Men's Collection</option>
+                          <option value="1">Women's Collection</option>
+                          <option value="2">Unisex Collection</option>
+                      </select>
+                  </div>
+                  <div class="col-md-4">
+                      <label for="priceRange" class="form-label text-muted">Price Range</label>
+                      <div class="price-range-slider mt-2 mb-3">
+                        <input type="range" class="form-range" min="0" max="10000" step="10" value="0">
+                    </div>
+                      <div class="d-flex align-items-center">
+                          <input type="number" class="form-control text-center me-2 price-input" placeholder="0">
+                          <span class="text-muted">-</span>
+                          <input type="number" class="form-control text-center ms-2 price-input" placeholder="10000">
+                      </div>
+                  </div>
+                  <div class="col-md-4">
+                      <label for="selectBrand" class="form-label text-muted">Select Brand</label>
+                      <select class="form-select" id="selectBrand">
+                          <option selected>All Brands</option>
+                          <option value="1">Brand A</option>
+                          <option value="2">Brand B</option>
+                      </select>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </div>
+  <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+      <div class="col">
+          <div class="card product-card h-100 shadow-sm rounded">
+              <div class="product-image-wrapper">
+                  <img src="../media/listing-1.jpg" class="card-img-top" alt="Sports R12">
+                  <div class="price-overlay">
+                      <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                      <i class="far fa-heart heart-icon"></i>
+                  </div>
+              </div>
+              <div class="card-body">
+                  <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+                  <h5 class="product-title fw-bold mb-2">Sports R12</h5>
+                  <div class="rating mb-3">
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="far fa-star text-warning"></i>
+                  </div>
+                  <div class="d-flex justify-content-between button-group">
+                      <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                      <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="col">
+          <div class="card product-card h-100 shadow-sm rounded">
+              <div class="product-image-wrapper">
+                  <img src="../media/list-8.jpg" class="card-img-top" alt="Centrix Diamonds">
+                  <div class="price-overlay">
+                      <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                      <i class="far fa-heart heart-icon"></i>
+                  </div>
+              </div>
+              <div class="card-body">
+                  <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+                  <h5 class="product-title fw-bold mb-2">Centrix Diamonds</h5>
+                  <div class="rating mb-3">
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star-half-alt text-warning"></i>
+                  </div>
+                  <div class="d-flex justify-content-between button-group">
+                      <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                      <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="col">
+          <div class="card product-card h-100 shadow-sm rounded">
+              <div class="product-image-wrapper">
+                  <img src="../media/list-10.jpg" class="card-img-top" alt="Quantum R12">
+                  <div class="price-overlay">
+                      <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                      <i class="far fa-heart heart-icon"></i>
+                  </div>
+              </div>
+              <div class="card-body">
+                  <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+                  <h5 class="product-title fw-bold mb-2">Quantum R12</h5>
+                  <div class="rating mb-3">
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                  </div>
+                  <div class="d-flex justify-content-between button-group">
+                      <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                      <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="col">
+          <div class="card product-card h-100 shadow-sm rounded">
+              <div class="product-image-wrapper">
+                  <img src="../media/list-8.jpg" class="card-img-top" alt="Florence Classic">
+                  <div class="price-overlay">
+                      <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                      <i class="far fa-heart heart-icon"></i>
+                  </div>
+              </div>
+              <div class="card-body">
+                  <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+                  <h5 class="product-title fw-bold mb-2">Florence Classic</h5>
+                  <div class="rating mb-3">
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="fas fa-star text-warning"></i>
+                      <i class="far fa-star text-warning"></i>
+                  </div>
+                  <div class="d-flex justify-content-between button-group">
+                      <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                      <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+      <div class="col">
+        <div class="card product-card h-100 shadow-sm rounded">
+            <div class="product-image-wrapper">
+                <img src="../media/list-2.jpg" class="card-img-top" alt="Sports R12">
+                <div class="price-overlay">
+                    <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                    <i class="far fa-heart heart-icon"></i>
+                </div>
+            </div>
+            <div class="card-body">
+                <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+                <h5 class="product-title fw-bold mb-2">Edge Rose</h5>
+                <div class="rating mb-3">
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="fas fa-star text-warning"></i>
+                    <i class="far fa-star text-warning"></i>
+                </div>
+                <div class="d-flex justify-content-between button-group">
+                    <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                    <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="col">
+      <div class="card product-card h-100 shadow-sm rounded">
+          <div class="product-image-wrapper">
+              <img src="../media/list-3.jpg" class="card-img-top" alt="Sports R12">
+              <div class="price-overlay">
+                  <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                  <i class="far fa-heart heart-icon"></i>
+              </div>
+          </div>
+          <div class="card-body">
+              <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+              <h5 class="product-title fw-bold mb-2">Color Fit</h5>
+              <div class="rating mb-3">
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="fas fa-star text-warning"></i>
+                  <i class="far fa-star text-warning"></i>
+              </div>
+              <div class="d-flex justify-content-between button-group">
+                  <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                  <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+              </div>
+          </div>
+      </div>
+  </div>
+  <div class="col">
+    <div class="card product-card h-100 shadow-sm rounded">
+        <div class="product-image-wrapper">
+            <img src="../media/list-5.jpg" class="card-img-top" alt="Sports R12">
+            <div class="price-overlay">
+                <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+                <i class="far fa-heart heart-icon"></i>
+            </div>
+        </div>
+        <div class="card-body">
+            <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+            <h5 class="product-title fw-bold mb-2">Reflex Play</h5>
+            <div class="rating mb-3">
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="fas fa-star text-warning"></i>
+                <i class="far fa-star text-warning"></i>
+            </div>
+            <div class="d-flex justify-content-between button-group">
+                <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+                <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="col">
+  <div class="card product-card h-100 shadow-sm rounded">
+      <div class="product-image-wrapper">
+          <img src="../media/list-6.png" class="card-img-top" alt="Sports R12">
+          <div class="price-overlay">
+              <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+              <i class="far fa-heart heart-icon"></i>
+          </div>
+      </div>
+      <div class="card-body">
+          <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+          <h5 class="product-title fw-bold mb-2">Vinateg T23</h5>
+          <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="far fa-star text-warning"></i>
+          </div>
+          <div class="d-flex justify-content-between button-group">
+              <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+              <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+          </div>
+      </div>
+  </div>
+</div>
+<div class="col">
+  <div class="card product-card h-100 shadow-sm rounded">
+      <div class="product-image-wrapper">
+          <img src="../media/list-7.jpg" class="card-img-top" alt="Sports R12">
+          <div class="price-overlay">
+              <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+              <i class="far fa-heart heart-icon"></i>
+          </div>
+      </div>
+      <div class="card-body">
+          <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+          <h5 class="product-title fw-bold mb-2">World Time</h5>
+          <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="far fa-star text-warning"></i>
+          </div>
+          <div class="d-flex justify-content-between button-group">
+              <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+              <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+          </div>
+      </div>
+  </div>
+</div>
+
+<div class="col">
+  <div class="card product-card h-100 shadow-sm rounded">
+      <div class="product-image-wrapper">
+          <img src="../media/list-9.jpg" class="card-img-top" alt="Sports R12">
+          <div class="price-overlay">
+              <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+              <i class="far fa-heart heart-icon"></i>
+          </div>
+      </div>
+      <div class="card-body">
+          <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+          <h5 class="product-title fw-bold mb-2">DiaStar Original</h5>
+          <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="far fa-star text-warning"></i>
+          </div>
+          <div class="d-flex justify-content-between button-group">
+              <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+              <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+          </div>
+      </div>
+  </div>
+</div>
+<div class="col">
+  <div class="card product-card h-100 shadow-sm rounded">
+      <div class="product-image-wrapper">
+          <img src="../media/list-10.jpg" class="card-img-top" alt="Sports R12">
+          <div class="price-overlay">
+              <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+              <i class="far fa-heart heart-icon"></i>
+          </div>
+      </div>
+      <div class="card-body">
+          <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+          <h5 class="product-title fw-bold mb-2">Hyper Chrome</h5>
+          <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="far fa-star text-warning"></i>
+          </div>
+          <div class="d-flex justify-content-between button-group">
+              <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+              <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+          </div>
+      </div>
+  </div>
+</div>
+<div class="col">
+  <div class="card product-card h-100 shadow-sm rounded">
+      <div class="product-image-wrapper">
+          <img src="../media/listing-1.jpg" class="card-img-top" alt="Sports R12">
+          <div class="price-overlay">
+              <span class="price-text fw-bold">Price <span class="text-warning">$75.00</span></span>
+              <i class="far fa-heart heart-icon"></i>
+          </div>
+      </div>
+      <div class="card-body">
+          <p class="category-text text-muted mb-1">Category: Men's Collection</p>
+          <h5 class="product-title fw-bold mb-2">True Automatic</h5>
+          <div class="rating mb-3">
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="fas fa-star text-warning"></i>
+              <i class="far fa-star text-warning"></i>
+          </div>
+          <div class="d-flex justify-content-between button-group">
+              <button class="btn btn-dark btn-sm flex-grow-1 me-2 add-to-cart-btn"><i class="fas fa-shopping-cart me-1"></i> Add to Cart</button>
+              <button class="btn btn-dark btn-sm flex-grow-1 buy-now-btn"><i class="fas fa-wallet me-1"></i> Buy Now</button>
+          </div>
+      </div>
+  </div>
+</div>
+  </div>
+</div>
+<section class="bg-white paginationblock d-flex justify-content-center" aria-label="Page navigation example">
+  <ul class="pagination mb-5">
+      <li class="page-item">
+          <a class="page-link" href="#" aria-label="Previous">
+              <span aria-hidden="true">&laquo;</span>
+          </a>
+      </li>
+      <li class="page-item"><a class="page-link" href="#">1</a></li>
+      <li class="page-item"><a class="page-link" href="#">2</a></li>
+      <li class="page-item"><a class="page-link" href="#">3</a></li>
+      <li class="page-item">
+          <a class="page-link" href="#" aria-label="Next">
+              <span aria-hidden="true">&raquo;</span>
+          </a>
+      </li>
+  </ul>
+</section>
+<section >
+    <div class="banner">
+      <div class="banner-content">
+        <h1>Seeling a <span class="highlight">Time</span> with Trust</h1>
+        <p>Assertively disintermediate intermandated products for innovative Collaboratively syndicatego forward platforms.</p>
+        <a href="./Shop/shop.html" class="btn btn-shopnow">Shop Now <i class="fa fa-arrow-circle-right"></i></a>
+      </div>
+      <div class="banner-image">
+        <img class="z-1" src="../media/p10.png" alt="Watches">
+      </div>
+    </div>
+  </section>
+<footer class=" text-white pt-5 pb-4">
+  <div class="container">
+      <div class="row"> 
+          <div class="col-12 col-md-3 mb-4 textcompany">
+              <h5 class="mb-5">
+                  <img src="../media/logo.png" alt="WristArc Logo" class="footer-logo me-2"><br>
+              </h5>
+              <p class="description">
+                  Our watches are made for your wrists, Crafted with Love & Care. We strive to
+                  provide all kinds of watches, from
+                  classic to the latest designs. We sell
+                  authentic products with warranties.
+              </p>
+              <h6 class="mt-4 mb-3 d-flex Follow">Follow us on <div class="underline"></div></h6>
+              <ul class="list-inline mb-0">
+                  <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-facebook-f"></i></a></li>
+                  <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-twitter"></i></a></li>
+                  <li class="list-inline-item me-3"><a href="#" class="text-white"><i class="fab fa-instagram"></i></a></li>
+                  <li class="list-inline-item"><a href="#" class="text-white"><i class="fab fa-linkedin-in"></i></a></li>
+              </ul>
+          </div>
+
+          <div class="col-12 col-md-2 mb-4 link" >
+              <h6 class="mb-5">Quick links</h6>
+              <ul class="list-unstyled">
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../aboutus/About us.html" class=" text-decoration-none">About Us</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Shop Now</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Privacy Policy</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Brands</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="../Contact us/Contactus.html" class=" text-decoration-none">Contact Us</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Returns</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Site Map</a></li>
+              </ul>
+          </div>
+
+          <div class="col-12 col-md-2 mb-4 link">
+              <h6 class="mb-5">My Account</h6>
+              <ul class="list-unstyled">
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Login</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Register</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">My Account</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Cart</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Checkout</a></li>
+                  <li class="mb-2"><i class="fa fa-arrow-circle-right"></i><a href="#" class=" text-decoration-none">Wishlist</a></li>
+              </ul>
+          </div>
+
+          <div class="col-12 col-md-3 mb-4 link">
+              <h6 class="mb-5">Contact Us</h6>
+              <p class="small mb-2"><i class="fas fa-map-marker-alt me-2"></i>A101, Mumbai India.</p>
+              <p class="small mb-2"><i class="fas fa-envelope me-2"></i>demo@example.com</p>
+              <p class="small mb-2"><i class="fas fa-phone me-2"></i>+91-1234567890</p>
+              <p class="small"><i class="fas fa-clock me-2"></i>Mon-Sat 10:00pm - 7:00pm</p>
+          </div>
+
+          <div class="col-12 col-md-2 mb-4">
+              <h6 class="mb-3">Quick Inquiry</h6>
+              <form class="">
+                  <div>
+                      <input type="text" class="form-control form-control-sm" placeholder="Name">
+                  </div>
+                  <div>
+                      <input type="email" class="form-control form-control-sm" placeholder="Email">
+                  </div>
+                  <div>
+                      <input type="tel" class="form-control form-control-sm" placeholder="Phone">
+                  </div>
+                  <div>
+                      <input type="text" class="form-control form-control-sm" placeholder="Subject">
+                  </div>
+                  <button type="submit" class="btn" id="btn-sumbit">Submit</button>
+              </form>
+          </div>
+      </div>
+      <hr class="my-4 border-secondary">
+      <div class="row align-items-center small">
+          <div class="col-12 col-md-4 text-md-start text-center mb-2 mb-md-0">
+              <p class="mb-0 ">&copy; All rights reserved.</p>
+          </div>
+          <div class="col-12 col-md-4 text-center mb-2 mb-md-0 PaymentMethods">
+              <img src="../media/mastercard.png" alt="Payment Methods" class="img-fluid">
+              <img src="../media/visa.png" alt="Payment Methods" class="img-fluid">
+              <img src="../media/paypal.png" alt="Payment Methods" class="img-fluid">    
+          </div>
+          <div class="col-12 col-md-4 text-md-end text-center ">
+              <ul class="list-inline mb-0">
+                  <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Shipping Policy</a></li>
+                  <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Terms of use</a></li>
+                  <li class="list-inline-item"><a href="#" class="text-white text-decoration-none">Privacy policy</a></li>
+              </ul>
+          </div>
+      </div>
+  </div>
+</footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js" integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"></script>
+</body>
+</html>
